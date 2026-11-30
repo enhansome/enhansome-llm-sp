@@ -18,10 +18,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2025-07-31T02:38:24Z",
-                "open_issues": 518,
+                "open_issues": 517,
                 "owner": "Hannibal046",
                 "repo": "Awesome-LLM",
-                "stars": 27523,
+                "stars": 27524,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:28:47.696Z"
@@ -39,10 +39,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2025-08-20T01:27:47Z",
-                "open_issues": 321,
+                "open_issues": 324,
                 "owner": "corca-ai",
                 "repo": "awesome-llm-security",
-                "stars": 1726,
+                "stars": 1725,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -126,8 +126,8 @@
                 "id": 200722670,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T13:50:14Z",
-                "open_issues": 456,
+                "last_commit": "2026-11-30T17:04:05Z",
+                "open_issues": 453,
                 "owner": "NVIDIA-NeMo",
                 "repo": "Speech",
                 "stars": 18798,
@@ -158,11 +158,11 @@
                 "id": 639097338,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T22:27:39Z",
-                "open_issues": 644,
+                "last_commit": "2026-11-30T15:39:41Z",
+                "open_issues": 651,
                 "owner": "NVIDIA",
                 "repo": "garak",
-                "stars": 10233,
+                "stars": 10255,
                 "topics": [
                   "ai",
                   "llm-evaluation",
@@ -220,7 +220,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T14:22:36.561Z",
+    "last_updated": "2026-11-30T17:05:40.187Z",
     "original_repository_info": {
       "archived": false,
       "description": "Papers and resources related to the security and privacy of LLMs 🤖",
